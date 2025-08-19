@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pizza Recipe Card</title>
+  <link rel="stylesheet" href="pizza.css">
+</head>
+<body>
+
+<div class="recipe-card">
+  <h1>Delicious Pizza</h1>
+  <img src="./img/pizza.jpg" alt="Pizza" class="recipe-img">
+
+  <div class="info">
+    <p><strong>Preparation Time:</strong> 30 mins</p> 
+    <p><strong>Serving Size:</strong> 2-3 People</p>
+  </div>
+
+  <!-- Ingredients -->
+  <button class="toggle-btn" onclick="toggleIngredients()">Show Ingredients</button>
+  <ul id="ingredients" class="hidden">
+    <li>2 cups all-purpose flour</li>
+    <li>1 tsp yeast</li>
+    <li>1/2 cup warm water</li>]
+    <li>1/2 cup pizza sauce</li>
+    <li>1 cup mozzarella cheese</li>
+    <li>Toppings: onion, capsicum, olives</li> 
+  </ul>
+
+  <!-- Steps -->
+  <div class="steps">
+    <button id="startBtn" onclick="startCooking()">Start Cooking</button>
+    <ol id="cooking-steps">
+      <li>Prepare the dough and let it rise.</li>
+      <li>Roll the dough and spread pizza sauce.</li>
+      <li>Add cheese and toppings.</li>
+      <li>Bake in oven at 200°C for 15 mins.</li>
+      <li>Serve hot and enjoy!</li>
+    </ol>
+  </div>
+
+  <!-- Progress Bar -->
+  <div class="progress-container"> 
+    <div class="progress-bar" id="progress"></div>
+  </div>
+
+  <!-- Timer + Print -->
+  <div class="extras">
+    <p id="timer">Timer: 0s</p>
+    <button onclick="printRecipe()">Print Recipe</button>
+  </div>
+</div>
+
+<script src="pizza.js"></script>
+</body>
+</html>
